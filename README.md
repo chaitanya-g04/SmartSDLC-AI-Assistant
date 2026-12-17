@@ -1,9 +1,14 @@
 
-# SmartSDLC – AI-Powered Code Assistant
+# SmartSDLC - AI-Powered Development Assistant
 
-An AI-powered Smart Software Development Life Cycle (SmartSDLC) application that helps developers generate code, understand requirements, and improve software development productivity.
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen)
+![React](https://img.shields.io/badge/React-Vite-blue)
+![Ollama](https://img.shields.io/badge/AI-Ollama-black)
 
-This project was originally developed as part of a virtual internship and has been enhanced with a Java Spring Boot backend and a React frontend.
+SmartSDLC is a full-stack AI assistant that helps developers generate code, understand requirements, and improve software development productivity.
+
+The application combines a Java Spring Boot REST API, a React interface, and a locally hosted Ollama model to provide a private, configurable AI-assisted development workflow.
 
 ---
 
