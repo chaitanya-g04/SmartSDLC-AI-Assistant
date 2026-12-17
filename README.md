@@ -7,6 +7,13 @@ A Java full-stack rebuild of the SmartSDLC internship chatbot. The project conta
 ---
 
 ## 1. What this project does
+## Application Screenshots
+
+### Dashboard
+![SmartSDLC Dashboard](docs/screenshots/Dashboard.png)
+
+### AI Code Generation
+![AI Code Generation](docs/screenshots/Code_Generation.png)
 
 SmartSDLC is a web application for common programming-assistant tasks. A user selects a task, chooses a programming language, enters a requirement and/or source code, and submits it to the Java backend.
 
